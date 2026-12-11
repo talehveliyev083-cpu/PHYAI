@@ -2,9 +2,9 @@
 
 import { useMemo, useState } from "react";
 import {
-  Activity, BarChart3, Bot, CalendarDays, Check, ChevronDown, CircleHelp,
-  Clock3, Command, FileText, Gauge, LayoutDashboard, Menu, MessageSquare,
-  MoreHorizontal, Plus, Search, Send, Settings, ShieldCheck, Sparkles,
+  Activity, BarChart3, Bot, CalendarDays, ChevronDown, CircleHelp,
+  Clock3, Command, FileText, LayoutDashboard, Menu, 
+  MoreHorizontal, Search, Send, Settings, ShieldCheck, Sparkles,
   Video, X, Youtube, Zap
 } from "lucide-react";
 import {

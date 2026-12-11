@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -23,7 +22,7 @@ export default function LoginPage() {
     const { error } = await supabase.auth.signInWithOAuth({
       provider: "google",
       options: {
-        redirectTo: `${window.location.origin}/dashboard`,
+        redirectTo: `${window.location.origin}/auth/callback`,
       },
     });
 
@@ -39,15 +38,10 @@ export default function LoginPage() {
         <div className="mb-5 text-3xl font-bold tracking-[0.2em] text-blue-300">
           PHYAI
         </div>
-
-        <h1 className="text-xl font-semibold">
-          Welcome to PHYAI
-        </h1>
-
+        <h1 className="text-xl font-semibold">Welcome to PHYAI</h1>
         <p className="mt-2 text-sm text-slate-400">
           Sign in to manage your YouTube channel.
         </p>
-
         <button
           onClick={signInWithGoogle}
           disabled={loading}
@@ -55,14 +49,7 @@ export default function LoginPage() {
         >
           {loading ? "Connecting..." : "Continue with Google"}
         </button>
-
-        {error && (
-          <p className="mt-4 text-sm text-red-400">{error}</p>
-        )}
-
-        <p className="mt-6 text-xs text-slate-500">
-          Secure sign-in powered by Google and Supabase.
-        </p>
+        {error && <p className="mt-4 text-sm text-red-400">{error}</p>}
       </div>
     </main>
   );

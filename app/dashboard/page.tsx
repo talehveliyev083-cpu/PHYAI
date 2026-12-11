@@ -1,10 +1,9 @@
-
 "use client";
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import Dashboard from "@/components/Dashboard";
 import { createClient } from "@/lib/supabase/client";
+import Dashboard from "@/components/dashboard";
 
 export default function DashboardPage() {
   const router = useRouter();
